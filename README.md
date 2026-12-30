@@ -36,14 +36,9 @@ The source uses a fitted log-based conversion to estimate force from raw sensor 
 - Arduino: open `firmware/finalcodefortb/finalcodefortb.ino` in Arduino IDE, select the Nano 33 BLE Sense Rev2 board and install ArduinoBLE. Earlier sketches are kept in separate folders and are not compiled together.
 - iOS: open `ios/GripSense Brush.xcodeproj` in Xcode with an SDK supporting the original iOS 26.5 deployment target. The project uses a generic bundle identifier; select your own development team for device signing. A physical Bluetooth-capable iPhone is needed for a hardware demonstration.
 
-## Portfolio copy and limitations
+## Source Notes and Limitations
 
-This is a prepared copy of the supplied source for code review. The Arduino sketches and app entry point are unchanged. To protect private information, the legacy preconfigured account and its migration routine were removed from the main Swift file. Fresh users can use the app's ordinary account creation flow. Account-specific Xcode settings and local IDE files were omitted. The missing custom Info.plist reference was removed because the project already enables generated Info.plist settings, including its Bluetooth usage description. No participant records are included.
+The repository includes the primary Arduino firmware, earlier development iterations, and the iOS application source code. To protect private information, the legacy preconfigured account and its migration routine were removed from the main Swift file. Fresh users can use the app's ordinary account creation flow. Account-specific Xcode settings and local IDE files were omitted. The missing custom Info.plist reference was removed because the project already enables generated Info.plist settings, including its Bluetooth usage description. No participant records are included.
 
 The supplied hardware and iOS code were inspected but not compiled or run in the preparation environment. The compatibility of this exact firmware/app pair, including handling of squeeze-result messages, should be confirmed on the actual prototype. The prototype is not a substitute for clinical evaluation. Local profile authentication and storage are prototype implementations, not an audited security system.
 
-## Demonstration
-
-Working demonstration videos and build documentation are intended to accompany the MIT Maker Portfolio submission separately.
-
-No open-source license file has been added.
